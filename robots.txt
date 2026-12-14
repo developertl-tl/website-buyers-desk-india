@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://developertl-tl.github.io/website-buyers-desk-india/sitemap.xml
